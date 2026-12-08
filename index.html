@@ -20,7 +20,7 @@ button{font:inherit;font-weight:700;min-height:52px;border:0;border-radius:12px;
 <button id="go">Unlock</button><div id="err" role="alert"></div></form>
 <script>
 {
-const D={s:"AA9ZBlp8pkv7FGIaAEQUgA==",i:"+I+MRyZafkcexd1k",n:600000,k:14};
+const D={s:"AA9ZBlp8pkv7FGIaAEQUgA==",i:"SqBG7FK1qV7c4jKQ",n:600000,k:14};
 const u=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{})}
 async function data(){const p=[];for(let i=0;i<D.k;i++)p.push(fetch('d/'+i+'.txt').then(r=>{if(!r.ok)throw 0;return r.text()}));return (await Promise.all(p)).join('').replace(/\s/g,'')}
